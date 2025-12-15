@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Portal - ODINFLY</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Inter:wght@400;700&family=Neue+Montreal&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --odin-black: #000000;
+            --odin-blue: #00C6F8;
+            --flight-silver: #B8C2CC;
+        }
+
+        body {
+            background-color: var(--odin-black);
+            color: var(--flight-silver);
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .login-container {
+            text-align: center;
+        }
+
+        input {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid var(--flight-silver);
+            color: var(--flight-silver);
+            padding: 10px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <h1>Client Portal</h1>
+        <form action="/login" method="POST">
+            <input type="password" id="password" name="password" placeholder="Enter Password">
+            <button type="submit">Login</button>
+        </form>
+    </div>
+</body>
+</html>
